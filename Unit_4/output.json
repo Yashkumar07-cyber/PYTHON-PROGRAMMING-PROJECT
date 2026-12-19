@@ -1,0 +1,77 @@
+{
+    "statistics": {
+        "mean": 64.08,
+        "min": 29.0,
+        "max": 92.0,
+        "count": 12,
+        "per_branch": {
+            "CSE": {
+                "count": 4,
+                "avg": 69.75
+            },
+            "ECE": {
+                "count": 3,
+                "avg": 60.33
+            },
+            "MECH": {
+                "count": 3,
+                "avg": 69.0
+            },
+            "CIVIL": {
+                "count": 2,
+                "avg": 51.0
+            }
+        }
+    },
+    "records": [
+        {
+            "ID": 1,
+            "Name": "Aarav",
+            "Branch": "CSE",
+            "Score": 78.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 2,
+            "Name": "Diya",
+            "Branch": "CSE",
+            "Score": 92.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 5,
+            "Name": "Rohan",
+            "Branch": "MECH",
+            "Score": 67.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 6,
+            "Name": "Sneha",
+            "Branch": "MECH",
+            "Score": 81.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 8,
+            "Name": "Anita",
+            "Branch": "CIVIL",
+            "Score": 73.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 10,
+            "Name": "Isha",
+            "Branch": "ECE",
+            "Score": 88.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 11,
+            "Name": "Jay",
+            "Branch": "CSE",
+            "Score": 64.0,
+            "Status": "Pass"
+        }
+    ]
+}
